@@ -1,0 +1,34 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# Airflow
+logs/
+airflow_logs/
+airflow_config/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large/generated data
+data/raw/
+data/processed/
+data/spark_processed/
+
+# Model files
+models/
+
+# Jupyter
+.ipynb_checkpoints/
